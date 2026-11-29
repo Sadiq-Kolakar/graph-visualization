@@ -181,4 +181,4 @@ Guidelines:
 
 ## License
 
-[License](License)
+[License](License.md)
